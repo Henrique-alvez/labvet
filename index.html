@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TerraLabVet – Diagnóstico Animal | Camanducaia/MG</title>
+  <meta name="description" content="TerraLabVet – Diagnóstico Animal em Camanducaia/MG. Diagnóstico preciso, laboratório, raios-X, cirurgia, vacinas e atendimento veterinário especializado para animais de todos os portes." />
+  <meta name="theme-color" content="#0A2A6B" />
+  <meta property="og:title" content="TerraLabVet – Diagnóstico Animal" />
+  <meta property="og:description" content="Cuidado completo para quem você ama. Diagnóstico preciso, atendimento de confiança e todo o cuidado que seu pet merece." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logo.png" />
+  <link rel="icon" href="assets/logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VeterinaryCare",
+    "name": "TerraLabVet – Diagnóstico Animal",
+    "telephone": "+55 35 99172-7201",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Praça Dr. Benjamin Guilherme de Macedo, 132",
+      "addressLocality": "Camanducaia",
+      "addressRegion": "MG",
+      "postalCode": "37650-000",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "41" }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ SVG ICON SPRITE ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-paw" viewBox="0 0 24 24"><path fill="currentColor" d="M12 13.2c-2.6 0-5.6 3.1-5.6 5.4 0 1.5 1.1 2.2 2.4 2.2 1.3 0 2-.6 3.2-.6s1.9.6 3.2.6c1.3 0 2.4-.7 2.4-2.2 0-2.3-3-5.4-5.6-5.4zM6.3 12.6c1.3-.4 1.8-2 1.3-3.6-.5-1.6-2-2.6-3.2-2.2-1.3.4-1.8 2-1.3 3.6.5 1.6 1.9 2.6 3.2 2.2zm11.4 0c1.3.4 2.7-.6 3.2-2.2.5-1.6 0-3.2-1.3-3.6-1.3-.4-2.7.6-3.2 2.2-.5 1.6 0 3.2 1.3 3.6zM9.4 8.3c1.4 0 2.4-1.5 2.4-3.3S10.8 1.7 9.4 1.7 7 3.2 7 5s1 3.3 2.4 3.3zm5.2 0C16 8.3 17 6.8 17 5s-1-3.3-2.4-3.3-2.4 1.5-2.4 3.3 1 3.3 2.4 3.3z"/></symbol>
+      <symbol id="i-steth" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6H7v12a9 9 0 0 0 18 0V6h-3"/><path d="M16 27v5a10 10 0 0 0 20 0v-6"/><circle cx="36" cy="21" r="5"/><circle cx="36" cy="21" r="1.5" fill="currentColor"/></g></symbol>
+      <symbol id="i-cow" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12c-3-1-6-4-6-7M34 12c3-1 6-4 6-7"/><path d="M14 13c-4 0-8 1-9 4 2 2 5 3 9 2"/><path d="M34 13c4 0 8 1 9 4-2 2-5 3-9 2"/><path d="M14 12h20l-1 14c0 2-1 3-2 4H17c-1-1-2-2-2-4z"/><path d="M15 30c-1 2-1 5 1 8 2 3 5 4 8 4s6-1 8-4c2-3 2-6 1-8"/><circle cx="20" cy="36" r="1.3" fill="currentColor"/><circle cx="28" cy="36" r="1.3" fill="currentColor"/><circle cx="19.5" cy="21" r="1.4" fill="currentColor"/><circle cx="28.5" cy="21" r="1.4" fill="currentColor"/></g></symbol>
+      <symbol id="i-bird" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M30 10a7 7 0 0 0-12 5v6c-5 2-9 7-10 14l8-3c3 4 8 5 13 3 6-3 9-9 8-16l-3-3"/><path d="M30 10l7 3-5 2"/><circle cx="25.5" cy="14" r="1.4" fill="currentColor"/><path d="M21 24c2 3 6 4 9 3"/><path d="M22 36l-2 7M28 36l1 7"/><path d="M6 43h36"/></g></symbol>
+      <symbol id="i-scalpel" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M42 6L22 26l-4-4L36 4c2-1 5 0 6 2z"/><path d="M22 26L8 40c-1 1-3 2-4 2 0-1 1-3 2-4l12-16"/><path d="M27 21l4 4"/></g></symbol>
+      <symbol id="i-flask" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 5h12M20 5v13L9 37c-2 3 0 6 3 6h24c3 0 5-3 3-6L28 18V5"/><path d="M13 30h22"/><circle cx="21" cy="36" r="1.6" fill="currentColor"/><circle cx="28" cy="34" r="1.2" fill="currentColor"/></g></symbol>
+      <symbol id="i-xray" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M24 11v26"/><path d="M15 17c3-1 6-1 9 1 3-2 6-2 9-1M14 23c3-1 7-1 10 1 3-2 7-2 10-1M15 29c3-1 6-1 9 1 3-2 6-2 9-1"/></g></symbol>
+      <symbol id="i-pills" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="15" width="28" height="14" rx="7" transform="rotate(-35 17 22)"/><path d="M14 14l7 11"/><circle cx="34" cy="32" r="10"/><path d="M27 25l14 14"/></g></symbol>
+      <symbol id="i-syringe" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M34 4l10 10M39 9l-7 7"/><path d="M32 12l4 4L17 35l-6 1 1-6z"/><path d="M11 36l-7 8"/><path d="M24 20l3 3M20 24l3 3"/></g></symbol>
+      <symbol id="i-pawbig" viewBox="0 0 48 48"><g fill="currentColor"><ellipse cx="24" cy="32" rx="10" ry="8.5"/><ellipse cx="10" cy="21" rx="4.2" ry="5.4" transform="rotate(-20 10 21)"/><ellipse cx="38" cy="21" rx="4.2" ry="5.4" transform="rotate(20 38 21)"/><ellipse cx="18" cy="11" rx="4.2" ry="5.6"/><ellipse cx="30" cy="11" rx="4.2" ry="5.6"/></g></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="3"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 17.5h.01M12 17.5h.01"/></g></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></g></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 20.5S3 15 3 8.8A4.8 4.8 0 0 1 12 6.3a4.8 4.8 0 0 1 9 2.5C21 15 12 20.5 12 20.5z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.4l3.2 3.1L17 8.8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.8a7.7 7.7 0 0 0-7.7 7.7c0 5.6 7.7 12.7 7.7 12.7s7.7-7.1 7.7-12.7A7.7 7.7 0 0 0 12 1.8zm0 10.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
+      <symbol id="i-whats" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A9.9 9.9 0 1 0 12 2zm0 18.1c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.1zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5-4.9-4.6 6.6-.8z"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
+      <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></g></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-google" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A11.9 11.9 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#inicio">Pular para o conteúdo</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="TerraLabVet – Diagnóstico Animal, voltar ao início">
+        <img class="brand__logo" src="assets/logo.png" alt="Logo TerraLabVet" width="52" height="52" onerror="this.closest('.brand').classList.add('brand--nologo')" />
+        <span class="brand__text">
+          <span class="brand__name">Terra<b>LabVet</b></span>
+          <span class="brand__tag">Diagnóstico Animal</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link is-active">Início</a></li>
+          <li class="nav__item--dropdown">
+            <a href="#servicos" class="nav__link" aria-haspopup="true">Serviços <svg class="nav__chev"><use href="#i-chev"/></svg></a>
+            <div class="dropdown" role="menu">
+              <a href="#servicos" data-service="Veterinário" role="menuitem"><svg><use href="#i-steth"/></svg>Veterinário</a>
+              <a href="#servicos" data-service="Animais Grandes" role="menuitem"><svg><use href="#i-cow"/></svg>Animais Grandes</a>
+              <a href="#servicos" data-service="Animais Silvestres" role="menuitem"><svg><use href="#i-bird"/></svg>Animais Silvestres</a>
+              <a href="#servicos" data-service="Cirurgia Veterinária" role="menuitem"><svg><use href="#i-scalpel"/></svg>Cirurgia Veterinária</a>
+              <a href="#servicos" data-service="Laboratório" role="menuitem"><svg><use href="#i-flask"/></svg>Laboratório</a>
+              <a href="#servicos" data-service="Raios-X de Animais" role="menuitem"><svg><use href="#i-xray"/></svg>Raios-X de Animais</a>
+              <a href="#servicos" data-service="Remédios Veterinários" role="menuitem"><svg><use href="#i-pills"/></svg>Remédios Veterinários</a>
+              <a href="#servicos" data-service="Testes Veterinários" role="menuitem"><svg><use href="#i-syringe"/></svg>Testes Veterinários</a>
+              <a href="#servicos" data-service="Vacinas para Animais" role="menuitem"><svg><use href="#i-pawbig"/></svg>Vacinas para Animais</a>
+            </div>
+          </li>
+          <li><a href="#sobre" class="nav__link">Sobre nós</a></li>
+          <li><a href="#avaliacoes" class="nav__link">Avaliações</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+        <button class="btn btn--mint nav__cta-mobile" data-open-modal type="button">
+          <svg><use href="#i-calendar"/></svg> Agendar exame
+        </button>
+        <div class="nav__mobile-info">
+          <a href="tel:+5535991727201"><svg><use href="#i-phone"/></svg>(35) 99172-7201</a>
+          <span><svg><use href="#i-pin"/></svg>Camanducaia/MG</span>
+        </div>
+      </nav>
+
+      <button class="btn btn--mint btn--sm header__cta" data-open-modal type="button">
+        <svg><use href="#i-calendar"/></svg> Agendar exame
+      </button>
+
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__paws" aria-hidden="true">
+        <svg style="--x:3%;--y:14%;--s:34px;--d:0s"><use href="#i-paw"/></svg>
+        <svg style="--x:44%;--y:12%;--s:30px;--d:1.2s"><use href="#i-paw"/></svg>
+        <svg style="--x:93%;--y:16%;--s:32px;--d:.6s"><use href="#i-paw"/></svg>
+        <svg style="--x:2%;--y:52%;--s:28px;--d:2s"><use href="#i-paw"/></svg>
+        <svg style="--x:46%;--y:46%;--s:34px;--d:1.6s"><use href="#i-paw"/></svg>
+        <svg style="--x:95%;--y:56%;--s:30px;--d:.3s"><use href="#i-paw"/></svg>
+        <svg style="--x:30%;--y:84%;--s:24px;--d:2.4s"><use href="#i-paw"/></svg>
+      </div>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__eyebrow reveal" data-delay="0"><svg><use href="#i-paw"/></svg> TerraLabVet · Diagnóstico Animal</span>
+          <h1 class="hero__title reveal" data-delay="1">Cuidado completo<br />para <span class="text-mint">quem você ama.</span></h1>
+          <p class="hero__subtitle reveal" data-delay="2">Diagnóstico preciso, atendimento de confiança<br class="hide-sm" /> e todo o cuidado que seu pet merece.</p>
+          <div class="hero__actions reveal" data-delay="3">
+            <button class="btn btn--mint btn--lg" data-open-modal type="button">
+              <svg><use href="#i-calendar"/></svg> Agendar exame
+            </button>
+            <a href="#servicos" class="btn btn--ghost btn--lg">Conheça os serviços</a>
+          </div>
+          <ul class="hero__features reveal" data-delay="4">
+            <li><svg><use href="#i-paw"/></svg><span>Equipe<br />Especializada</span></li>
+            <li><svg><use href="#i-shield"/></svg><span>Resultados<br />Rápidos</span></li>
+            <li><svg><use href="#i-heart"/></svg><span>Bem-estar<br />Animal</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal reveal--right" data-delay="2">
+          <div class="hero__frame">
+            <div class="hero__hole">
+              <img class="hero__pets" src="assets/img/hero-pets.jpg" alt="Cachorro golden retriever e gato rajado felizes" onerror="this.closest('.hero__frame').classList.add('is-empty')" />
+              <svg class="hero__placeholder" aria-hidden="true"><use href="#i-pawbig"/></svg>
+            </div>
+            <span class="hero__spark" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+          <div class="hero__badge hero__badge--rating">
+            <svg class="g"><use href="#i-google"/></svg>
+            <div><strong>5,0</strong> <span class="stars stars--sm"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><small>41 avaliações no Google</small></div>
+          </div>
+          <div class="hero__badge hero__badge--fast">
+            <span class="hero__badge-icon"><svg><use href="#i-flask"/></svg></span>
+            <div><strong>Laboratório próprio</strong><small>Diagnóstico com precisão</small></div>
+          </div>
+        </div>
+      </div>
+
+      <svg class="hero__wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 64c180 40 360 52 560 30S980 10 1180 26s200 30 260 38v56H0z" fill="#5BE3A8" opacity=".55"/>
+        <path d="M0 80c200 30 400 40 600 20s420-60 620-40c90 9 160 22 220 34v26H0z" fill="#fff"/>
+      </svg>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="section services" id="servicos">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="section-title__line"></span>
+          <h2>Nossos <span class="text-mint-dark">Serviços</span></h2>
+          <span class="section-title__line"></span>
+        </div>
+        <p class="section-lead reveal">Uma estrutura completa para cuidar da saúde do seu animal em todas as fases da vida — do atendimento clínico ao diagnóstico laboratorial e por imagem.</p>
+
+        <div class="services__grid">
+          <article class="service-card reveal" data-delay="0" tabindex="0">
+            <div class="service-card__icon"><svg><use href="#i-steth"/></svg></div>
+            <h3>Veterinário</h3>
+            <p>Consultas clínicas e acompanhamento completo da saúde do seu pet.</p>
+          </article>
+          <article class="service-card reveal" data-delay="1" tabindex="0">
+            <div class="service-card__icon"><svg><use href="#i-cow"/></svg></div>
+            <h3>Animais Grandes</h3>
+            <p>Atendimento especializado para bovinos, equinos e animais de produção.</p>
+          </article>
+          <article class="service-card reveal" data-delay="2" tabindex="0">
+            <div class="service-card__icon"><svg><use href="#i-bird"/></svg></div>
+            <h3>Animais Silvestres</h3>
+            <p>Cuidado dedicado a aves, répteis e outros animais silvestres e exóticos.</p>
+          </article>
+          <article class="service-card reveal" data-delay="3" tabindex="0">
+            <div class="service-card__icon"><svg><use href="#i-scalpel"/></svg></div>
+            <h3>Cirurgia Veterinária</h3>
+            <p>Procedimentos cirúrgicos com segurança, técnica e monitoramento.</p>
+          </article>
+          <article class="service-card reveal" data-delay="4" tabindex="0">
+            <div class="service-card__icon"><svg><use href="#i-flask"/></svg></div>
+            <h3>Laboratório</h3>
+            <p>Exames laboratoriais com precisão e agilidade nos resultados.</p>
+          </article>
+          <article class="service-card reveal" data-delay="5" tabindex="0">
+            <div class="service-card__icon"><svg><use href="#i-xray"/></svg></div>
+            <h3>Raios-X de Animais</h3>
+            <p>Diagnóstico por imagem para avaliações rápidas e confiáveis.</p>
+          </article>
+          <article class="service-card reveal" data-delay="6" tabindex="0">
+            <div class="service-card__icon"><svg><use href="#i-pills"/></svg></div>
+            <h3>Remédios Veterinários</h3>
+            <p>Medicamentos e orientação adequada para cada tratamento.</p>
+          </article>
+          <article class="service-card reveal" data-delay="7" tabindex="0">
+            <div class="service-card__icon"><svg><use href="#i-syringe"/></svg></div>
+            <h3>Testes Veterinários</h3>
+            <p>Testes rápidos e específicos para um diagnóstico assertivo.</p>
+          </article>
+          <article class="service-card reveal" data-delay="8" tabindex="0">
+            <div class="service-card__icon"><svg><use href="#i-pawbig"/></svg></div>
+            <h3>Vacinas para Animais</h3>
+            <p>Protocolos de vacinação para proteger seu animal em todas as idades.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section about" id="sobre">
+      <svg class="about__deco about__deco--1" aria-hidden="true"><use href="#i-pawbig"/></svg>
+      <div class="container about__inner">
+        <div class="about__media reveal reveal--left">
+          <div class="about__img-wrap">
+            <img src="assets/img/about-vet.jpg" alt="Veterinária examinando um gato e um cachorro na clínica TerraLabVet" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+          </div>
+          <div class="about__float">
+            <span class="about__float-icon"><svg><use href="#i-heart"/></svg></span>
+            <div><strong>Cuidado humanizado</strong><small>Para animais de todos os portes</small></div>
+          </div>
+        </div>
+
+        <div class="about__content">
+          <span class="pill reveal">Sobre a Terra LabVet</span>
+          <h2 class="about__title reveal" data-delay="1">Tradição, tecnologia<br />e amor pelos <span class="text-mint-dark">animais.</span></h2>
+          <p class="reveal" data-delay="2">A Terra LabVet é uma clínica veterinária completa, oferecendo diagnóstico preciso, tratamento de qualidade e atendimento especializado para animais de todos os portes.</p>
+          <ul class="checklist">
+            <li class="reveal" data-delay="3"><svg><use href="#i-check"/></svg>Atendimento especializado</li>
+            <li class="reveal" data-delay="4"><svg><use href="#i-check"/></svg>Estrutura moderna</li>
+            <li class="reveal" data-delay="5"><svg><use href="#i-check"/></svg>Cuidado em cada detalhe</li>
+          </ul>
+          <div class="about__actions reveal" data-delay="6">
+            <button class="btn btn--primary" data-open-modal type="button"><svg><use href="#i-calendar"/></svg> Agendar exame</button>
+            <a href="#contato" class="btn btn--link">Como chegar <svg><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AVALIAÇÕES ============ -->
+    <section class="section reviews" id="avaliacoes">
+      <svg class="reviews__deco" aria-hidden="true"><use href="#i-pawbig"/></svg>
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="section-title__line"></span>
+          <h2>O que dizem nossos clientes</h2>
+          <span class="section-title__line"></span>
+        </div>
+
+        <div class="reviews__grid">
+          <article class="review-card review-card--google reveal" data-delay="0">
+            <div class="google-word" aria-label="Google"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></div>
+            <p class="review-card__label">Resumo de avaliações do Google</p>
+            <div class="rating">
+              <span class="rating__value" data-count="5.0">5,0</span>
+              <span class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <span class="rating__count">(41)</span>
+            </div>
+            <a class="review-card__link" href="https://www.google.com/maps/search/?api=1&query=TerraLabVet+Camanducaia+MG" target="_blank" rel="noopener">Ver avaliações <svg><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="review-card reveal" data-delay="1">
+            <div class="review-card__head">
+              <span class="avatar avatar--a" aria-hidden="true">M</span>
+              <div>
+                <span class="stars stars--sm"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+                <small>Avaliação no Google</small>
+              </div>
+            </div>
+            <blockquote>“Resultados rápidos para maior agilidade no tratamento dos pacientes.”</blockquote>
+          </article>
+
+          <article class="review-card reveal" data-delay="2">
+            <div class="review-card__head">
+              <span class="avatar avatar--b" aria-hidden="true">R</span>
+              <div>
+                <span class="stars stars--sm"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+                <small>Avaliação no Google</small>
+              </div>
+            </div>
+            <blockquote>“Equipe extremamente atenciosa, profissional e cuidadosa em todas as etapas.”</blockquote>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO / LOCALIZAÇÃO ============ -->
+    <section class="section location" id="contato">
+      <div class="container">
+        <div class="location__card reveal">
+          <div class="location__info">
+            <span class="location__pin"><svg><use href="#i-pin"/></svg></span>
+            <div>
+              <h2>Nos encontre em<br /><span>Camanducaia/MG</span></h2>
+              <address>
+                Praça Dr. Benjamin Guilherme de Macedo, 132<br />
+                Camanducaia – MG, 37650-000
+              </address>
+              <div class="hours" id="hours">
+                <h3 class="hours__title"><svg><use href="#i-clock"/></svg> Horário de funcionamento <span class="hours__status" id="hoursStatus" hidden></span></h3>
+                <ul class="hours__list">
+                  <li data-day="1"><span>Segunda-feira</span><span>09:00 – 18:00</span></li>
+                  <li data-day="2"><span>Terça-feira</span><span>09:00 – 18:00</span></li>
+                  <li data-day="3"><span>Quarta-feira</span><span>09:00 – 18:00</span></li>
+                  <li data-day="4"><span>Quinta-feira</span><span>09:00 – 18:00</span></li>
+                  <li data-day="5"><span>Sexta-feira</span><span>09:00 – 18:00</span></li>
+                  <li data-day="6" class="is-closed"><span>Sábado</span><span>Fechado</span></li>
+                  <li data-day="0" class="is-closed"><span>Domingo</span><span>Fechado</span></li>
+                </ul>
+              </div>
+              <div class="location__actions">
+                <a class="btn btn--mint" href="tel:+5535991727201"><svg><use href="#i-phone"/></svg> (35) 99172-7201</a>
+                <a class="btn btn--outline-light" href="https://wa.me/5535991727201" target="_blank" rel="noopener"><svg><use href="#i-whats"/></svg> WhatsApp</a>
+              </div>
+            </div>
+          </div>
+          <div class="location__map">
+            <iframe
+              title="Mapa: TerraLabVet em Camanducaia/MG"
+              src="https://www.google.com/maps?q=Pra%C3%A7a%20Dr.%20Benjamin%20Guilherme%20de%20Macedo%2C%20132%2C%20Camanducaia%20-%20MG%2C%2037650-000&z=17&output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <a class="location__maplink" href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Dr.+Benjamin+Guilherme+de+Macedo%2C+132%2C+Camanducaia+-+MG" target="_blank" rel="noopener">Ver no Google Maps <svg><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <a href="#inicio" class="brand brand--footer" aria-label="TerraLabVet, voltar ao início">
+        <img class="brand__logo" src="assets/logo.png" alt="Logo TerraLabVet" width="64" height="64" loading="lazy" onerror="this.closest('.brand').classList.add('brand--nologo')" />
+        <span class="brand__text">
+          <span class="brand__name">Terra<b>LabVet</b></span>
+          <span class="brand__tag">Diagnóstico Animal</span>
+        </span>
+      </a>
+      <nav class="footer__nav" aria-label="Menu do rodapé">
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn btn--mint" href="https://wa.me/5535991727201?text=Ol%C3%A1%2C%20TerraLabVet!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg><use href="#i-whats"/></svg> Fale conosco</a>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <div class="footer__contacts">
+          <span><svg><use href="#i-pin"/></svg> Camanducaia/MG</span>
+          <a href="tel:+5535991727201"><svg><use href="#i-phone"/></svg> (35) 99172-7201</a>
+          <span><svg><use href="#i-clock"/></svg> Seg a Sex, 09h às 18h</span>
+        </div>
+        <p class="footer__tagline"><em>Terra LabVet — Saúde e bem-estar em todas as fases da vida.</em> <svg><use href="#i-paw"/></svg></p>
+      </div>
+      <div class="container footer__copy">© <span id="year"></span> TerraLabVet – Diagnóstico Animal. Todos os direitos reservados.</div>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING ACTIONS ============ -->
+  <a class="fab-whats" href="https://wa.me/5535991727201?text=Ol%C3%A1%2C%20TerraLabVet!%20Gostaria%20de%20agendar%20um%20exame." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+    <svg><use href="#i-whats"/></svg>
+  </a>
+  <button class="to-top" id="toTop" aria-label="Voltar ao topo"><svg><use href="#i-chev"/></svg></button>
+
+  <!-- ============ MODAL AGENDAMENTO ============ -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button class="modal__close" data-close-modal aria-label="Fechar"><svg><use href="#i-close"/></svg></button>
+      <div class="modal__head">
+        <span class="modal__icon"><svg><use href="#i-calendar"/></svg></span>
+        <div>
+          <h2 id="modalTitle">Agendar exame</h2>
+          <p>Preencha os dados e finalize o agendamento pelo WhatsApp.</p>
+        </div>
+      </div>
+      <form class="form" id="scheduleForm" novalidate>
+        <div class="form__row">
+          <label class="field">
+            <span>Seu nome *</span>
+            <input type="text" name="nome" required autocomplete="name" placeholder="Ex.: Maria Silva" />
+          </label>
+          <label class="field">
+            <span>Telefone *</span>
+            <input type="tel" name="telefone" required autocomplete="tel" placeholder="(35) 90000-0000" inputmode="tel" />
+          </label>
+        </div>
+        <div class="form__row">
+          <label class="field">
+            <span>Nome do animal</span>
+            <input type="text" name="pet" placeholder="Ex.: Thor" />
+          </label>
+          <label class="field">
+            <span>Espécie</span>
+            <select name="especie">
+              <option value="">Selecione</option>
+              <option>Cão</option>
+              <option>Gato</option>
+              <option>Equino</option>
+              <option>Bovino</option>
+              <option>Ave / Silvestre</option>
+              <option>Outro</option>
+            </select>
+          </label>
+        </div>
+        <div class="form__row">
+          <label class="field">
+            <span>Serviço *</span>
+            <select name="servico" id="serviceSelect" required>
+              <option value="">Selecione o serviço</option>
+              <option>Veterinário</option>
+              <option>Animais Grandes</option>
+              <option>Animais Silvestres</option>
+              <option>Cirurgia Veterinária</option>
+              <option>Laboratório</option>
+              <option>Raios-X de Animais</option>
+              <option>Remédios Veterinários</option>
+              <option>Testes Veterinários</option>
+              <option>Vacinas para Animais</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Data de preferência</span>
+            <input type="date" name="data" id="dateInput" />
+          </label>
+        </div>
+        <label class="field">
+          <span>Observações</span>
+          <textarea name="obs" rows="3" placeholder="Conte um pouco sobre o que seu animal precisa"></textarea>
+        </label>
+        <button type="submit" class="btn btn--mint btn--block btn--lg"><svg><use href="#i-whats"/></svg> Enviar pelo WhatsApp</button>
+        <p class="form__note">Ao enviar, você será direcionado ao WhatsApp da TerraLabVet com a mensagem preenchida.</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

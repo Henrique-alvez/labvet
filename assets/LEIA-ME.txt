@@ -1,0 +1,7 @@
+Coloque aqui os arquivos de imagem (nomes exatos usados no index.html):
+
+assets/logo.png            -> logo original da TerraLabVet (quadrada, fundo transparente, min. 256x256)
+assets/img/hero-pets.jpg   -> foto do cachorro + gato para o Hero (min. 1200x1100)
+assets/img/about-vet.jpg   -> foto da veterinária com os pets, seção "Sobre" (min. 1200x900)
+
+Enquanto os arquivos não existirem, o site exibe um fallback (patinha / nome em texto), sem quebrar o layout.
